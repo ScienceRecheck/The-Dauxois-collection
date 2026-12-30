@@ -1,0 +1,22 @@
+# Source documents and locally generated files
+pdfs/
+**/work/
+**/evidence/
+**/metadata/
+**/tools/
+*.pdf
+*.png
+*.jpg
+*.pgm
+*.svg
+*.html
+*.zip
+*.gz
+__pycache__/
+*.pyc
+.venv/
+.env*
+*.log
+
+# Optional external sources can have no filename extension.
+/external/

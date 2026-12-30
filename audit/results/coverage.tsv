@@ -1,0 +1,152 @@
+id	file	pages	mode	retained_images	regions	table_markers	other_versions	top_nonversion_text_match	covered_tokens	local_pct	candidate_doi	note
+000	2013_CFMToulouseAttractor.pdf	4	text	3	4	0		001	53	2.4		Automated screening • see candidate matches in the TSV files
+001	2013_CFMToulousePSI.pdf	6	text	10	7	0		071	171	5.24		Automated screening • see candidate matches in the TSV files
+002	2014_SutherlandDauxoisPeacock.pdf	20	text	37	41	0		044	182	1.47		§5 • repeated lines examined in context
+003	2018_SalonCultureJeux MathematiquesSaintRaymondDauxois.pdf	6	text	27	10	0			0			Automated screening • see candidate matches in the TSV files
+004	2019JstatMech104015.pdf	13	text	0	7	0		026	118	2.05	10.1088/1742-5468/ab47fd	Automated screening • see candidate matches in the TSV files
+005	2019_DavisJFM880_743.pdf	21	text	6	31	0		045	428	3.53	10.1017/jfm.2019.741	Automated screening • see candidate matches in the TSV files
+006	2019_brunet_prf.pdf	25	text	41	51	1		016	870	6.56	10.1103/PhysRevFluids.4.034801	§6 • checks of frequencies or dimensionless numbers
+007	2019_epl19613-offprints.pdf	7	text	7	24	0		076	13	0.28	10.1209/0295-5075/126/17001	Automated screening • see candidate matches in the TSV files
+008	2020PhysRevB101_024501.pdf	8	text	9	26	0		038	14	0.21	10.1103/PhysRevB.101.024501	Automated screening • see candidate matches in the TSV files
+009	2020PhysRevE101_030102.pdf	5	text	5	24	0		085	56	1.25	10.1103/PhysRevE.101.030102	Automated screening • see candidate matches in the TSV files
+010	2020_PRF_ManiDheeraj.pdf	23	text	12	61	1		018	471	3.53	10.1103/PhysRevFluids.5.074804	Automated screening • see candidate matches in the TSV files
+011	2020_PhysRevLett.124.204502.pdf	5	text	15	24	0		062	68	1.66	10.1103/PhysRevLett.124.204502	Automated screening • see candidate matches in the TSV files
+012	2020_refdp202067p26.pdf	5	text	10	10	0		149	46	1.22	10.1051/refdp/202067026	Automated screening • see candidate matches in the TSV files
+013	2021_JFM_924_A15.pdf	34	text	49	92	3		014	69	0.34	10.1017/jfm.2021.618	Automated screening • see candidate matches in the TSV files
+014	2021_JFM_926_A12.pdf	36	text	100	112	1		042	640	3.01	10.1017/jfm.2021.703	§5 • repeated lines examined in context
+015	2021_PhysRevFluids.6.020501.pdf	40	text	18	101	1		041	70	0.29	10.1103/PhysRevFluids.6.020501	Automated screening • see candidate matches in the TSV files
+016	2021_PhysRevFluids.6.074801.pdf	27	text	59	46	1		006	872	5.4	10.1103/PhysRevFluids.6.074801	§6 • checks of frequencies or dimensionless numbers
+017	2022_CNSNS_Laetitia Paper_1.pdf	14	text	4	11	0		026	62	0.76	10.1016/j.cnsns.2022.106917	§4 • thresholds, finite spacing in (36), derivative order and wording
+018	2022_MathInEngin.5_1.pdf	34	text	12	54	0		010	471	2.72	10.3934/mine.2023016	Automated screening • see candidate matches in the TSV files
+019	2023_JPO_OnukiJoubaudDauxois.pdf	23	text	4	93	1		041	113	0.64	10.1175/JPO-D-22-0152.1	§6 • 58 matching rates • nonlinear dynamics outside the scope of this check
+020	2023_PhysRevFluids.8.104802.pdf	20	text	11	53	1		016	295	2.98	10.1103/PhysRevFluids.8.104802	Automated screening • see candidate matches in the TSV files
+021	2024_PhysRevFluids.9.094806.pdf	18	text	13	52	1		010	467	4.76	10.1103/PhysRevFluids.9.094806	Automated screening • see candidate matches in the TSV files
+022	AnnualReviewDauxois2017.pdf	26	text	13	54	0	023,051	018	358	2.24	10.1146/annurev-fluid-122316-044539	Alternate versions excluded
+023	AnnualReviewDauxois2018.pdf	28	text	15	59	0	022,051	018	358	2.03	10.1146/annurev-fluid-122316-044539	Alternate versions excluded
+024	BUP868_25.pdf	16	text	13	14	0		125	109	1.73		Automated screening • see candidate matches in the TSV files
+025	BUP870_1.pdf	4	text	6	7	0		024	13	0.86		Automated screening • see candidate matches in the TSV files
+026	CNSNS_Chendjou_2018.pdf	13	text	3	5	0		004	105	1.38	10.1016/j.cnsns.2018.01.006	§4 • published correction identified
+027	Chaos_15_015110.pdf	11	text	10	77	0		083	3254	34.87	10.1063/1.1854273	§1 • two 2004 figure versions, 2D surfaces, critical density and threshold • conservative 2D results in both deposits
+028	CompExpNum_resubmitted_vfinal.pdf	23	text	9	46	0	042	029	585	4.7		Alternate versions excluded
+029	Dauxoisetal_The+Ocean+in+Motion.pdf	18	text	10	41	0		037	3562	52.39	10.1007/978-3-319-71934-4_16	§5 • articles, chapter and conference papers on waves
+030	EIP57_132.2016.pdf	12	text	12	72	0		073	1807	20.68	10.1007/s00348-016-2212-y	§5 • articles, chapter and conference papers on waves
+031	EPL113_44001.2016.pdf	6	text	11	17	1		029	1303	27.22	10.1209/0295-5075/113/44001	§5 • articles, chapter and conference papers on waves
+032	EPL113_60008.2016.pdf	6	text	1	6	0		104	30	0.51	10.1209/0295-5075/113/60008	Automated screening • see candidate matches in the TSV files
+033	EXPF07_1.pdf	7	text	15	17	0	079	087	149	3.34		Alternate versions excluded
+034	GRL40_1.2013.pdf	6	text	3	19	3		002	75	1.53	10.1002/2013GL058064	§3 • source comments reproduce both laboratory stratification ratios
+035	Gostiaux_Fluvisu05_New.pdf	6	text	5	9	0	125	033	44	2.2		Alternate versions excluded
+036	GravitationMicrocanonique.pdf	15	text	0	11	0		048	1329	15.38		Automated screening • see candidate matches in the TSV files
+037	ICTAM2016_Dauxois.pdf	8	text	8	16	0		029	3567	71.27	10.1016/j.piutam.2017.03.017	§5 • articles, chapter and conference papers on waves
+038	IEEE_ILIAS_2018.pdf	7	text	15	34	0		006	248	4.93	10.1109/ISPRAS.2017.00029	Automated screening • see candidate matches in the TSV files
+039	ISSF_mercier.pdf	8	text	38	10	1		071	113	3.61		Automated screening • see candidate matches in the TSV files
+040	JFM2021_907_A2.pdf	17	text	54	45	0		051	192	2.2	10.1017/jfm.2020.806	Automated screening • see candidate matches in the TSV files
+041	JFM2021_915_A77.pdf	14	text	5	18	1		019	113	1.35	10.1017/jfm.2021.119	Automated screening • see candidate matches in the TSV files
+042	JFM793_109.2016.pdf	23	text	11	48	0	028	043	846	6.69	10.1017/jfm.2016.119	Alternate versions excluded
+043	JFM811_544.2017.pdf	25	text	21	41	2		042	841	6.28	10.1017/jfm.2016.759	Automated screening • see candidate matches in the TSV files
+044	JFM831_101.2017.pdf	27	text	1	35	7		002	183	1.19	10.1017/jfm.2017.616	Automated screening • see candidate matches in the TSV files
+045	JFM845_203.2018.pdf	23	text	24	49	0		042	683	5.77	10.1017/jfm.2018.236	Automated screening • see candidate matches in the TSV files
+046	JGRO122_2017.pdf	12	text	9	14	0		030	131	1.7	10.1002/2017JC013309	Automated screening • see candidate matches in the TSV files
+047	JPA_50_ 12LT02_2017.pdf	9	text	11	23	0		058	220	5.75	10.1088/1751-8121/aa5fcf	Automated screening • see candidate matches in the TSV files
+048	JPhysA2014_47_22_225001.pdf	20	text	1	29	0		036	1316	12.35	10.1088/1751-8113/47/22/225001	Automated screening • see candidate matches in the TSV files
+049	NewsLetterStatPhys190118.pdf	2	text	0	0	0			0			§5 • multi-author bulletin
+050	PLA159_390.1991.pdf	6	text	6	7	0		066	123	3.58		Automated screening • see candidate matches in the TSV files
+051	Paper_ARFMV_submitted.pdf	28	text	18	27	0	022,023	018	322	2.19	10.1146/annurev-fluid-122316-044539	Alternate versions excluded
+052	Perth.pdf	6	text	8	11	0		033	114	5.55		Automated screening • see candidate matches in the TSV files
+053	PhysFluids_24_014105.pdf	15	text	7	41	1		054	446	4.32	10.1063/1.3675627	Automated screening • see candidate matches in the TSV files
+054	PhysFluids_24_041703.pdf	6	text	10	16	0		053	302	7.68	10.1063/1.4706183	Automated screening • see candidate matches in the TSV files
+055	PhysFluids_24_086602.pdf	10	text	4	23	0		054	305	5.04	10.1063/1.4745880	Automated screening • see candidate matches in the TSV files
+056	PhysFluids_28_011703.pdf	7	text	12	27	0		018	188	4.59	10.1063/1.4939001	§5 • repeated lines examined in context
+057	PhysLifeRev03.008.2014.pdf	3	text	1	11	0	068	067	12	0.49	10.1016/j.plrev.2014.01.005	Alternate versions excluded
+058	PhysRevE.91.032927.pdf	5	text	0	15	0		047	220	5.23	10.1103/PhysRevE.91.032927	Automated screening • see candidate matches in the TSV files
+059	PhysRevE.92.011001.2015.pdf	5	text	0	24	0		143	33	0.67	10.1103/PhysRevE.92.011001	Automated screening • see candidate matches in the TSV files
+060	PhysRevE_77_011125.2008.pdf	6	text	0	21	0		126	1256	25.38	10.1103/PhysRevE.77.011125	§5 • statistical physics and reuse
+061	PhysRevE_79_036112.pdf	7	text	0	9	0		140	283	4.62	10.1103/PhysRevE.79.036112	Automated screening • see candidate matches in the TSV files
+062	PhysRevFluids.2.114803.2017.pdf	18	text	5	36	1		006	390	3.8	10.1103/PhysRevFluids.2.114803	Automated screening • see candidate matches in the TSV files
+063	PhysRevLett.110.234501.pdf	5	text	8	16	2		011	48	1.29	10.1103/PhysRevLett.110.234501	Automated screening • see candidate matches in the TSV files
+064	PhysRevLett.112.148102.2014.pdf	5	text	6	18	0		103	14	0.32	10.1103/PhysRevLett.112.148102	Automated screening • see candidate matches in the TSV files
+065	PhysicaD57_267.1992.pdf	16	text	16	14	0		133	89	0.77		§5 • 1992–1993 papers and doctoral thesis
+066	PhysicaD66_35.1993.pdf	8	text	8	5	0		131	1388	32.34		§5 • 1992–1993 papers and doctoral thesis
+067	PhysicaD68_104.1993.pdf	12	text	13	52	0		131	1075	15.24	10.1016/0167-2789(93)90035-Y	§5 • 1992–1993 papers and doctoral thesis
+068	PhysicsofLifeReviews11(2014)173.pdf	3	text	1	11	0	057	067	12	0.5	10.1016/j.plrev.2014.01.005	Alternate versions excluded
+069	PilletMaasDauxois_reSubmitted_v12_black.pdf	27	text	6	58	0	076	045	389	3.13		Alternate versions excluded
+070	RR01-42.pdf	27	ocr	2	25	0		122	133	1.3		Automated screening • see candidate matches in the TSV files
+071	Rome_2011.pdf	8	text	3	8	0		001	171	4.96		Automated screening • see candidate matches in the TSV files
+072	VIIIth_ISSF_Dauxois.pdf	6	text	1	5	0		037	2190	78.98		§5 • articles, chapter and conference papers on waves
+073	VIIIth_ISSF_Odier.pdf	7	text	17	4	0		030	1806	64.45		§5 • articles, chapter and conference papers on waves
+074	amjphys68_552_2000.pdf	4	text	4	32	0		084	20	0.59		Automated screening • see candidate matches in the TSV files
+075	cnsns8_375.2003.pdf	13	text	3	18	0		088	109	1.84	10.1016/S1007-5704(03)00055-8	Automated screening • see candidate matches in the TSV files
+076	ejmflu3429-new_201901001589057044.pdf	16	text	5	48	0	069	045	316	2.59	10.1016/j.euromechflu.2019.01.008	Alternate versions excluded
+077	ejp200628p9.pdf	10	text	0	14	0	078	141	67	1.33	10.1088/0143-0807/26/5/S01	Alternate versions excluded
+078	ejp26_S3.pdf	9	text	0	13	0	077	141	67	1.35	10.1088/0143-0807/26/5/S01	Alternate versions excluded
+079	ep42_123.2007.pdf	8	text	4	17	0	033	091	157	3.49	10.1007/s00348-006-0225-7	Alternate versions excluded
+080	epjb16_659.2000.pdf	9	text	2	30	0		081	26	0.41		Automated screening • see candidate matches in the TSV files
+081	epjb29_577.2002.pdf	15	text	1	22	0		147	176	1.71	10.1140/epjb/e2002-00342-3	Automated screening • see candidate matches in the TSV files
+082	epjb34_193.2003.pdf	7	text	4	11	0		052	18	0.41	10.1140/epjb/e2003-00211-7	Automated screening • see candidate matches in the TSV files
+083	epjst_147_3.2007.pdf	21	text	6	42	0		027	3240	29.85	10.1140/epjst/e2007-00200-2	§1 • mixed caption and drawing, 2D surfaces, critical density and threshold • article-level credit in [36], separate driven chains
+084	epl55_154.2001.pdf	7	text	0	8	0		074	20	0.55		Automated screening • see candidate matches in the TSV files
+085	epl_104_17011.2013.pdf	6	text	2	13	0		058	70	1.43	10.1209/0295-5075/104/17011	Automated screening • see candidate matches in the TSV files
+086	epn37_2_9a10.pdf.pdf	3	text	0	23	0		088	35	1.0		Automated screening • see candidate matches in the TSV files
+087	grenoble2007.pdf	6	text	16	19	0		033	149	7.21		Automated screening • see candidate matches in the TSV files
+088	hmfspringer.pdf	30	text	1	48	0		086	155	1.31		§5 • HMF-03 energy cross-check and credited bicluster figure
+089	introspringer.pdf	19	text	1	15	1		126	408	5.37		Automated screening • see candidate matches in the TSV files
+090	jfm390_271.1999.pdf	25	text	14	14	1		108	293	2.9		Automated screening • see candidate matches in the TSV files
+091	jfm657_308.2010.pdf	27	text	11	37	5		051	163	1.27	10.1017/S0022112010002454	Automated screening • see candidate matches in the TSV files
+092	jfm704_37.2012.pdf	24	text	30	52	2		091	169	1.41	10.1017/jfm.2012.191	Automated screening • see candidate matches in the TSV files
+093	jfm723_1.2013.pdf	20	text	10	38	0		051	291	3.07	10.1017/jfm.2013.78	Automated screening • see candidate matches in the TSV files
+094	jfm758_739.2014.pdf	12	text	4	17	2		093	303	4.92	10.1017/jfm.2014.550	§5 • repeated lines examined in context
+095	jpIV8_147.1998.pdf	10	ocr	0	5	0		137	416	9.79		Automated screening • see candidate matches in the TSV files
+096	jpconf5_7_003.pdf	14	text	0	5	0		126	457	7.03	10.1088/1742-6596/7/1/003	Automated screening • see candidate matches in the TSV files
+097	jsp119_677.pdf	37	text	0	13	0		126	1972	16.15	10.1007/s10955-005-3768-8	§5 • statistical physics and reuse
+098	jsp128_1391.2007.pdf	24	text	1	38	3		097	18	0.2	10.1007/s10955-007-9346-5	§2 • Tables 1 and 2 • request calculation inputs
+099	jstat06_P06015.2010.pdf	18	text	0	13	0		105	134	1.57	10.1088/1742-5468/2010/06/P06015	Automated screening • see candidate matches in the TSV files
+100	jstat7_08_08001.2007.pdf	3	text	0	0	0		101	30	2.45	10.1088/1742-5468/2007/08/N08001	Automated screening • see candidate matches in the TSV files
+101	jstat_01_20.2007.pdf	14	text	2	16	1		126	217	3.34	10.1088/1742-5468/2007/01/P01020	§5 • statistical physics and reuse
+102	jstat_01_L01002.2012.pdf	12	text	1	7	0		103	1451	27.16	10.1088/1742-5468/2012/01/L01002	§5 • statistical physics and reuse
+103	jstat_12_P12010.2012.pdf	28	text	3	23	0		102	1332	9.69	10.1088/1742-5468/2012/12/P12010	§5 • statistical physics and reuse
+104	jstat_13_P11003.2013.pdf	11	text	0	8	0		059	33	0.71	10.1088/1742-5468/2013/11/P11003	§5 • statistical physics and reuse
+105	jstat_P03022.2011.pdf	17	text	0	17	0		099	134	1.66	10.1088/1742-5468/2011/03/P03022	Automated screening • see candidate matches in the TSV files
+106	jstatphys107_869.2002.pdf	23	ocr	1	16	0		146	166	2.74		Automated screening • see candidate matches in the TSV files
+107	longrangeberlin.pdf	4	text	0	19	0		138	131	4.53		§5 • HMF-01 plot comparison and HMF-03 energy convention
+108	macphee1999.pdf	8	ocr	1	3	0		112	357	19.97		Automated screening • see candidate matches in the TSV files
+109	mercier_matthieu_article_RNL2008.pdf	6	text	10	16	0	115	062	65	2.24		Alternate versions excluded
+110	nonlinearity10_617.1997.pdf	14	text	1	48	1		135	24	0.42		Automated screening • see candidate matches in the TSV files
+111	npg-18-193-2011.pdf	16	text	68	130	4		002	35	0.26	10.5194/npg-18-193-2011	Automated screening • see candidate matches in the TSV files
+112	pf16_1936.2004.pdf	6	text	5	43	0		108	357	9.06	10.1063/1.1711814	Automated screening • see candidate matches in the TSV files
+113	pf18_056602.2006.pdf	10	text	14	35	2		112	362	5.25	10.1063/1.2197528	Automated screening • see candidate matches in the TSV files
+114	pf19_028102.2007.pdf	4	text	4	14	0		113	113	3.45	10.1063/1.2472511	Automated screening • see candidate matches in the TSV files
+115	pf20_086601.2008.pdf	10	text	13	37	1	109	062	194	2.71	10.1063/1.2963136	Alternate versions excluded
+116	pf21_121702.2009.pdf	4	text	5	22	0		113	196	5.06	10.1063/1.3267096	Automated screening • see candidate matches in the TSV files
+117	pf6_1625.1994.pdf	3	text	81	15	0		118	133	6.1		Automated screening • see candidate matches in the TSV files
+118	pf8_487.1996.pdf	9	text	9	57	0		117	265	3.56		Automated screening • see candidate matches in the TSV files
+119	physicaA295_254.2001.pdf	7	text	6	7	0		081	147	7.28		Automated screening • see candidate matches in the TSV files
+120	physicaA337_36.2004.pdf	31	text	3	40	0		126	146	1.08	10.1016/j.physa.2004.01.041	§5 • HMF-01 plot comparison and HMF-03 energy convention
+121	physicaA365_177.2006.pdf	7	text	3	5	0		126	678	20.66	10.1016/j.physa.2006.01.005	§5 • statistical physics and reuse
+122	physicaD121_109.1998.pdf	18	text	18	102	0		083	179	1.89	10.1016/S0167-2789(98)00107-9	§1 • early profiles agree after changing units
+123	physicaD123_357.1998.pdf	11	text	11	29	0		136	1560	25.9		§5 • statistical physics and reuse
+124	physicaD216_1.2006.pdf	3	text	4	7	0			0		10.1016/j.physd.2006.02.001	Automated screening • see candidate matches in the TSV files
+125	physnln2005.pdf	6	ocr	5	10	0	035	024	109	4.34		Alternate versions excluded
+126	pr480_57.2009.pdf	103	text	8	98	1		097	1972	2.66	10.1016/j.physrep.2009.07.001	§5 • statistical physics and reuse
+127	prb54_313.1996.pdf	8	text	9	67	3		135	132	1.82	10.1103/PhysRevB.54.313	Automated screening • see candidate matches in the TSV files
+128	prb54_321.1996.pdf	11	text	9	89	1		135	268	2.38	10.1103/PhysRevB.54.321	Automated screening • see candidate matches in the TSV files
+129	prb55_6304.1997.pdf	5	text	6	32	0		147	13	0.3	10.1103/PhysRevB.55.6304	Automated screening • see candidate matches in the TSV files
+130	prb56_4987.1997.pdf	9	text	9	56	0		136	33	0.44	10.1103/PhysRevB.56.4987	Automated screening • see candidate matches in the TSV files
+131	pre47_684.1993.pdf	14	ocr	0	58	0		066	1376	17.11	10.1103/PhysRevE.47.684	§5 • 1992–1993 papers and doctoral thesis
+132	pre47_R44.1993.pdf	4	ocr	0	41	0		134	413	12.8	10.1103/PhysRevE.47.R44	§5 • 1992–1993 papers and doctoral thesis
+133	pre48_4768.1993.pdf	11	ocr	0	79	0		144	667	8.29	10.1103/PhysRevE.48.4768	§5 • 1992–1993 papers and doctoral thesis
+134	pre51_4027.1995.pdf	14	ocr	0	83	0		132	413	4.52	10.1103/PhysRevE.51.4027	Automated screening • see candidate matches in the TSV files
+135	pre55_3598.1997.pdf	15	text	18	107	0		136	414	3.29	10.1103/PhysRevE.55.3598	Automated screening • see candidate matches in the TSV files
+136	pre56_4025.1997.pdf	6	text	4	46	0		123	1543	26.01	10.1103/PhysRevE.56.4025	§5 • statistical physics and reuse
+137	pre56_R6229.1997.pdf	4	text	4	29	0		095	416	13.31	10.1103/PhysRevE.56.R6229	Automated screening • see candidate matches in the TSV files
+138	pre69_045501.2004.pdf	4	text	3	30	0		107	131	3.96	10.1103/PhysRevE.69.045501	Automated screening • see candidate matches in the TSV files
+139	pre72_045103.2005.pdf	4	text	2	3	0		096	454	11.65	10.1103/PhysRevE.72.045103	Automated screening • see candidate matches in the TSV files
+140	pre81_056110.2010.pdf	12	text	0	28	0		061	283	2.96	10.1103/PhysRevE.81.056110	Automated screening • see candidate matches in the TSV files
+141	pre_71_056111.pdf	10	text	14	62	0		126	369	5.08	10.1103/PhysRevE.71.056111	Automated screening • see candidate matches in the TSV files
+142	pre_75_011112.2007.pdf	4	text	3	9	0		126	126	3.44	10.1103/PhysRevE.75.011112	Automated screening • see candidate matches in the TSV files
+143	pre_83_061132.2011.pdf	7	text	0	11	0		105	75	1.31	10.1103/PhysRevE.83.061132	Automated screening • see candidate matches in the TSV files
+144	prl70_3935.1993.pdf	4	ocr	0	34	0		133	667	23.14	10.1103/PhysRevLett.70.3935	§5 • 1992–1993 papers and doctoral thesis
+145	prl78_1295.1997.pdf	4	text	3	26	0		135	208	6.01	10.1103/PhysRevLett.78.1295	Automated screening • see candidate matches in the TSV files
+146	prl85_6.2000.pdf	4	text	0	23	0		106	166	5.01	10.1103/PhysRevLett.85.6	Automated screening • see candidate matches in the TSV files
+147	prl89_110601.2002.pdf	4	text	1	7	0		081	176	5.94	10.1103/PhysRevLett.89.110601	Automated screening • see candidate matches in the TSV files
+148	proceeding_CFM09.pdf	5	text	5	9	0		092	74	3.34		Automated screening • see candidate matches in the TSV files
+149	pt61_55.2008.pdf	3	text	4	9	0		012	34	1.97		Automated screening • see candidate matches in the TSV files
+150	these.pdf	173	ocr	0	17	1		082	14	0.03		§5 • 1992–1993 papers and doctoral thesis

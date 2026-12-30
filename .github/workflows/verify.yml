@@ -1,0 +1,29 @@
+name: Check the physics review
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: "2"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - run: python3 -B verify.py
+      - run: python3 -B -m unittest discover -s tests -v
+      - name: Install the pinned numerical environment
+        run: |
+          python3.12 -m venv .venv
+          .venv/bin/python -m pip install --only-binary=:all: --require-hashes -r requirements-linux-py312.txt
+          .venv/bin/python -m pip check
+      - run: .venv/bin/python verify.py --calculations
+      - name: Check that regeneration preserves the published files
+        run: |
+          python3 -B audit/lookup.py --index
+          git diff --exit-code

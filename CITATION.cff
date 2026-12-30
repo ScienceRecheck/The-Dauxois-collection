@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite the version and finding ID you examined. The findings are preliminary and open to independent review."
+type: software
+title: "ScienceRecheck Physics — Reproducibility checks for the Dauxois collection"
+authors:
+  - name: "ScienceRecheck"
+version: "0.1.0"
+license: MIT
+keywords:
+  - physics
+  - reproducibility
+  - numerical methods
+  - open review

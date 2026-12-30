@@ -1,0 +1,8 @@
+id	doi	crossref_total	notice_doi	query
+017	10.1016/j.cnsns.2022.106917	0		https://api.crossref.org/works?filter=updates%3A10.1016%2Fj.cnsns.2022.106917&rows=20
+019	10.1175/JPO-D-22-0152.1	0		https://api.crossref.org/works?filter=updates%3A10.1175%2FJPO-D-22-0152.1&rows=20
+026	10.1016/j.cnsns.2018.01.006	1	10.1016/j.cnsns.2018.07.007	https://api.crossref.org/works?filter=updates%3A10.1016%2Fj.cnsns.2018.01.006&rows=20
+027	10.1063/1.1854273	0		https://api.crossref.org/works?filter=updates%3A10.1063%2F1.1854273&rows=20
+034	10.1002/2013GL058064	0		https://api.crossref.org/works?filter=updates%3A10.1002%2F2013GL058064&rows=20
+083	10.1140/epjst/e2007-00200-2	0		https://api.crossref.org/works?filter=updates%3A10.1140%2Fepjst%2Fe2007-00200-2&rows=20
+098	10.1007/s10955-007-9346-5	0		https://api.crossref.org/works?filter=updates%3A10.1007%2Fs10955-007-9346-5&rows=20
