@@ -1,6 +1,6 @@
-# ScienceRecheck · Physics
+# ScienceRecheck Physics · The Dauxois collection
 
-**v0.1.0 · Open for independent review · 30 December 2026**
+**v0.1.1 · Open for independent review · 31 December 2026**
 
 How much of a published result can a reader recover from the paper? We checked selected equations, tables, figures and citations in a collection of physics papers. We invite independent calculations, corrections and responses from the authors.
 
@@ -8,12 +8,20 @@ How much of a published result can a reader recover from the paper? We checked s
 
 > **Preliminary, AI-assisted work.** This version has not undergone independent scientific review. Our checks establish neither fraud nor plagiarism of others’ work. No finding attributes intent or individual responsibility.
 
+## Find the original papers
+
+[**151 PDFs with titles and direct links**](PDFS.md) · [**43 supplementary sources**](EXTERNAL.md) · [**Download and verification guide**](SOURCES.md) · [58 JPO input files](JPO_INPUTS.md)
+
+Open the [ENS de Lyon index](https://perso.ens-lyon.fr/thierry.dauxois/PAPERS/) or follow a finding to the exact PDF page. On 31 December 2026 all 194 source downloads matched the recorded SHA-256 digests. To retrieve just the two examples below, run `python3 -B audit/sources.py examples --download` from the repository root. The [guide](SOURCES.md) also explains how to check files manually.
+
+[Download the searchable HTML reader](https://github.com/ScienceRecheck/physics/releases/download/v0.1.1/ScienceRecheck-physics-v0.1.1.html) · [Release files and checksums](https://github.com/ScienceRecheck/physics/releases/tag/v0.1.1)
+
 ## Two results to check
 
 | Check | What we found | Start here |
 |---|---|---|
-| Divide ten pairs of measurements | Eight ratios round as printed. Two equal the reciprocal of the ratio in the row label. The effect on later calculations is unknown. | [GRL-01](FINDINGS.md#grl-01) · [Do the arithmetic](REVIEW.md#worked-check-in-one-minute) |
-| Integrate a linear stability model | All 58 printed growth rates agree within rounding at the supplied angles. Runs 1 and 2 have identical linear inputs. Nonlinear simulations fell outside this check. | [JPO-01](FINDINGS.md#jpo-01) · [Compare the rates](audit/results/floquet.tsv) |
+| Divide ten pairs of measurements | Eight ratios round as printed. Two equal the reciprocal of the ratio in the row label. The effect on later calculations is unknown. | [PDF p. 3](https://perso.ens-lyon.fr/thierry.dauxois/PAPERS/GRL40_1.2013.pdf#page=3) · [GRL-01](FINDINGS.md#grl-01) · [Do the arithmetic](REVIEW.md#worked-check-in-one-minute) |
+| Integrate a linear stability model | All 58 printed growth rates agree within rounding at the supplied angles. Runs 1 and 2 have identical linear inputs. Nonlinear simulations fell outside this check. | [PDF p. 10](https://perso.ens-lyon.fr/thierry.dauxois/PAPERS/2023_JPO_OnukiJoubaudDauxois.pdf#page=10) · [JPO-01](FINDINGS.md#jpo-01) · [Compare the rates](audit/results/floquet.tsv) |
 
 ## What the counts mean
 

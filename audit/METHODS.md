@@ -1,5 +1,7 @@
 # How to reproduce the checks
 
+[Source guide](../SOURCES.md) · [Original PDFs](../PDFS.md) · [Supplementary inputs](../EXTERNAL.md) · [JPO parameter files](../JPO_INPUTS.md)
+
 Run commands from the repository root unless a code block changes directories. The filenames and hashes identify the PDF versions reviewed. The calculation scripts do not download them.
 
 For another paper, start with a precise question, the version, assumptions, a criterion for agreement and a test that could disprove the initial explanation. The [charter](../CHARTER.md) describes the checks appropriate to different kinds of evidence. The [findings](../FINDINGS.md) distinguish source-page checks from checks supported by calculation files. The full screening scripts assume this manifest of 151 PDFs. Adapt document indices, OCR rules and figure coordinates before using another collection.

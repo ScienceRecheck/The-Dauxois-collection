@@ -7,6 +7,7 @@ def read(p):
     with (root/p).open(encoding='utf-8') as f:yield from csv.DictReader(f,delimiter='\t')
 docs={r['id']:r for r in read('results/inventory.tsv')}
 doi={r['id']:r['candidate_doi'] for r in read('results/doi.tsv')}
+titles={r['id']:r['title_or_label'] for r in read('results/source_titles.tsv')}
 def records():
     seen=set()
     for r in read('findings.tsv'):
@@ -21,7 +22,7 @@ def records():
             if min(pp) <= 0 or max(pp) > int(d['pages']):
                 raise ValueError(f"Page outside {i}")
             links=[d['source']+'#page='+str(j) for j in pp]
-            sources.append(dict(id=i,p=pp,links=links,pdf=d['file'],candidate_doi=doi[i] or None,sha256=d['verified_sha256']))
+            sources.append(dict(id=i,p=pp,links=links,pdf=d['file'],url=d['source'],title=titles[i],candidate_doi=doi[i] or None,sha256=d['verified_sha256']))
         r['sources']=sources
         r['evidence']=r['evidence'].split()
         for p in r['evidence']:
@@ -48,9 +49,9 @@ def markdown_records(data):
 
     parts = [
         '# ScienceRecheck · Findings',
-        '**Preliminary findings · v0.1.0** · [Request for independent review](REVIEW.md)',
+        '**Preliminary findings · v0.1.1** · [Request for independent review](REVIEW.md)',
         f'**{len(data)} findings** · [Report](REPORT.md) · [Charter](CHARTER.md) · '
-        '[Methods](audit/METHODS.md) · [Propose a correction](CONTRIBUTING.md)',
+        '[Source guide](SOURCES.md) · [151 PDFs](PDFS.md) · [Methods](audit/METHODS.md) · [Propose a correction](CONTRIBUTING.md)',
         'Numbered links point to the pages of the PDFs examined. Page numbers start at 1. '
         'The status describes the outcome of each check. It conveys neither '
         'severity nor a judgment about the authors.',
@@ -72,8 +73,11 @@ def markdown_records(data):
     for k in sections:
         parts.append(f'## {k}. {names[k]}')
         for row in groups[k]:
+            pdfs = []
             pages = []
             for doc in row['sources']:
+                pdfs.append(f"[{doc['id']} · {literal(doc['title'])}]({doc['url']}) "
+                            f"([file and hash](PDFS.md#pdf-{doc['id']}))")
                 pages.extend(f"[{doc['id']} p. {p}]({url})"
                              for p, url in zip(doc['p'], doc['links']))
             files = [
@@ -86,6 +90,7 @@ def markdown_records(data):
                 literal(row['finding']),
                 f"- **Caveat** — {literal(row['limitation'])}\n"
                 f"- **How to check** — {literal(row['test'])}\n"
+                f"- **Original PDFs** — {' · '.join(pdfs)}\n"
                 f"- **Source pages** — {' · '.join(pages)}\n"
                 f"- **Files** — {' · '.join(files)}",
             ])
@@ -106,6 +111,7 @@ def show(query,raw):
         print(r['id'],r['status'],'·',r['location'],'·',r['finding'])
         print('  Caveat —',r['limitation'],'Check —',r['test'])
         for d in r['sources']:
+            print(' ', d['title'], d['url'])
             print(' ',d['id'],d['pdf'],'p.',','.join(map(str,d['p'])), 'https://doi.org/'+d['candidate_doi'] if d['candidate_doi'] else '')
         print('  Files —',*r['evidence'])
     if not n:

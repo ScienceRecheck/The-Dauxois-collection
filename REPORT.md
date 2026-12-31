@@ -1,10 +1,10 @@
 # ScienceRecheck · Physics audit of the Dauxois collection
 
-**30 December 2026 · v0.1.0 · 151 PDFs · 2,153 pages**
+**31 December 2026 · v0.1.1 · 151 PDFs · 2,153 pages**
 
 > **Preliminary, AI-assisted review.** Independent scientific review is outstanding. [Check an argument or submit a correction](REVIEW.md).
 
-[Cross-checks against other authors](CROSSCHECK.md) · [Guide for AI agents](AI.md) · [Findings](FINDINGS.md) · [Charter](CHARTER.md) · [TSV registry](audit/findings.tsv) · [JSONL records](audit/findings.jsonl)
+[Source guide](SOURCES.md) · [All original PDFs](PDFS.md) · [Cross-checks against other authors](CROSSCHECK.md) · [Guide for AI agents](AI.md) · [Findings](FINDINGS.md) · [Charter](CHARTER.md) · [TSV registry](audit/findings.tsv) · [JSONL records](audit/findings.jsonl)
 
 Three energy profiles published in 2007 are **consistent with the traces published in 2005**, although the captions give different initial amplitudes. For the π mode under study, the digitized profiles and the published energy relation imply an amplitude near 0.15. The 2007 caption gives 0.126. Whether the underlying data are identical remains unresolved. Other checks identified discrepancies in tables and formulas. The documents examined do not establish intentional falsification, plagiarism of others’ work or individual responsibility on the part of any coauthor.
 

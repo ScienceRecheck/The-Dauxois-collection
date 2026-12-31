@@ -1,5 +1,11 @@
 # Record of revisions
 
+## v0.1.1 · 31 December 2026
+
+[Source guide](SOURCES.md) · [151 PDFs](PDFS.md) · [43 supplementary files](EXTERNAL.md) · [58 parameter links](JPO_INPUTS.md)
+
+The source directories add direct links, file sizes, identifiers and checksums. The optional [download tool](audit/sources.py) retrieves selected inputs on request. The stored page links, scientific findings, calculations and classifications are unchanged from [v0.1.0](https://github.com/ScienceRecheck/physics/releases/tag/v0.1.0). All 194 source files matched their recorded fingerprints on 31 December. See the [request for independent review](REVIEW.md).
+
 ## v0.1.0 · 30 December 2026
 
 First candidate for independent review. This version identifies the files and calculations being challenged. No external validation has been recorded for it.

@@ -4,7 +4,8 @@ type: software
 title: "ScienceRecheck Physics — Reproducibility checks for the Dauxois collection"
 authors:
   - name: "ScienceRecheck"
-version: "0.1.0"
+version: "0.1.1"
+repository-code: "https://github.com/ScienceRecheck/physics"
 license: MIT
 keywords:
   - physics

@@ -3,6 +3,7 @@ from pathlib import Path
 import tempfile, argparse, csv, json, shutil, subprocess, sys, re, math, os
 from urllib.parse import unquote
 from audit.lookup import markdown_records, records
+from audit.catalog import collection, external, parameter_files
 from audit.direct import check_rates, hand_checks
 from audit.counts import coverage
 from collections import Counter
@@ -187,11 +188,13 @@ def index():
     check(Counter(x['status'] for x in findings) == {
         'discrepancy':16, 'open question':8, 'attributed reuse':5,
         'consistent':4, 'typesetting error':2, 'published correction':1,
-        'document limitation':1}, 'Finding totals differ from v0.1.0')
+        'document limitation':1}, 'Finding totals differ from v0.1.1')
     check(len({s['id'] for row in findings for s in row['sources']}) == 35, 'Cited files')
     check(len({(s['id'], page) for row in findings for s in row['sources']
                for page in s['p']}) == 119, 'Cited pages')
     check_documentation(findings)
+    for name, render in (("PDFS.md", collection), ("EXTERNAL.md", external), ("JPO_INPUTS.md", parameter_files)):
+        check((root / name).read_text(encoding="utf-8") == render(), f"{name} is stale. Run python3 audit/catalog.py")
     coverage()
     external_checks(docs)
     spacing_checks(read(r/"spin_spacing.tsv"))

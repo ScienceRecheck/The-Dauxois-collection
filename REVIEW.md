@@ -1,8 +1,8 @@
 # Request for independent review
 
-**Physics · v0.1.0 · 30 December 2026**
+**Physics · v0.1.1 · 31 December 2026**
 
-[Findings](FINDINGS.md) · [Report](REPORT.md) · [Calculations](audit/METHODS.md) · [Response guide](CONTRIBUTING.md)
+[Source guide](SOURCES.md) · [PDFs](PDFS.md) · [Findings](FINDINGS.md) · [Report](REPORT.md) · [Calculations](audit/METHODS.md) · [Response guide](CONTRIBUTING.md)
 
 We invite physicists, numerical analysts, the authors of the papers and other readers to test one claim at a time. A short counterexample or a successful reproduction is useful on its own. The work is preliminary and AI-assisted. No external scientific validation is claimed.
 

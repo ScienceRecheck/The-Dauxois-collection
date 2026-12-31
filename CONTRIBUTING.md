@@ -24,6 +24,7 @@ For a pull request, edit the [TSV registry](audit/findings.tsv) and [report](REP
 
 ```bash
 python3 audit/lookup.py --index
+python3 audit/catalog.py
 python3 verify.py
 ```
 
