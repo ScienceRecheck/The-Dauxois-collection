@@ -1,0 +1,36 @@
+name: Publish the verified physics review
+on:
+  push:
+    branches:
+      - distribution/v0.1.1
+
+permissions: {}
+
+jobs:
+  release:
+    if: github.repository == 'ScienceRecheck/physics'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Confirm the tag, source tree and attachments
+        run: |
+          test "$(git rev-parse 'refs/tags/v0.1.1^{}')" = 9b2416752141508735420394678dc73f2cd1d9c9
+          git diff --exit-code v0.1.1 HEAD -- . ':(exclude)distribution' ':(exclude).github/workflows/distribution.yml'
+          cd distribution
+          echo '9fd5b061880df6fdd4821b9a6d9a38797448b6e15ae37b1e801dcb48b6d735c3  ScienceRecheck-physics-v0.1.1.zip' | sha256sum -c -
+          echo '8e386953339f709b5ea4269066d21b289b75a6a425d1136c3905450cb38b5943  ScienceRecheck-physics-v0.1.1.html' | sha256sum -c -
+          sha256sum -c SHA256SUMS
+      - name: Publish v0.1.1 for review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: distribution
+        run: |
+          gh release create v0.1.1 --repo ScienceRecheck/physics --verify-tag --prerelease \
+            --title "ScienceRecheck Physics v0.1.1 · The Dauxois collection and source guide" \
+            --notes-file NOTES.md ScienceRecheck-physics-v0.1.1.html ScienceRecheck-physics-v0.1.1.zip SHA256SUMS
