@@ -1,0 +1,36 @@
+name: Publish the verified physics review
+on:
+  push:
+    branches:
+      - distribution/v0.1.0
+
+permissions: {}
+
+jobs:
+  release:
+    if: github.repository == 'ScienceRecheck/physics'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Confirm the tag, source tree and attachments
+        run: |
+          test "$(git rev-parse 'refs/tags/v0.1.0^{}')" = 01b0275f9cae33479b6915ede9af03c8672192f4
+          git diff --exit-code v0.1.0 HEAD -- . ':(exclude)distribution' ':(exclude).github/workflows/distribution.yml'
+          cd distribution
+          echo '154a9fbdf8937887d954eec50dbfcf7e87cc82c03d088cd43de1f150e702aa75  ScienceRecheck-physics-v0.1.0.zip' | sha256sum -c -
+          echo '8be3c2ce1c7571ca902746b33cf7159ce5ecbaaf73e2a7eae5b09c485fcddcd2  ScienceRecheck-physics-v0.1.0.html' | sha256sum -c -
+          sha256sum -c SHA256SUMS
+      - name: Publish v0.1.0 for review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: distribution
+        run: |
+          gh release create v0.1.0 --repo ScienceRecheck/physics --verify-tag --prerelease \
+            --title "ScienceRecheck Physics v0.1.0 · Open for independent review" \
+            --notes-file NOTES.md ScienceRecheck-physics-v0.1.0.html ScienceRecheck-physics-v0.1.0.zip SHA256SUMS
