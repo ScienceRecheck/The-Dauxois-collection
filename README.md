@@ -1,4 +1,4 @@
-# ScienceRecheck Physics · The Dauxois collection
+# The Dauxois collection
 
 **v0.1.1 · Open for independent review · 31 December 2026**
 
