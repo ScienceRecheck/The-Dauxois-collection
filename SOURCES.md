@@ -1,6 +1,6 @@
 # Where to find the papers and reproduce a check
 
-**ScienceRecheck Physics · The Dauxois collection · v0.1.1**
+**The Dauxois collection · v0.1.1**
 
 [**151 original PDFs**](PDFS.md) · [**43 supplementary inputs**](EXTERNAL.md) · [**37 findings by ID**](FINDINGS.md) · [58 simulation parameter files](JPO_INPUTS.md) · [Reproduction methods](audit/METHODS.md)
 
@@ -26,11 +26,11 @@ The collection came from [Thierry Dauxois’s public ENS de Lyon index](https://
 
 For manual downloads, create `pdfs/` and `external/` in a working copy. Save each file under the exact name shown in its catalogue, preserving case, spaces and punctuation. Some supplementary PDFs have no filename extension. The repository and reading copy include links and measurements. The original publications remain on their hosts.
 
-For the optional command-line tool, use Python 3.12 from the repository root. Download and unpack the [versioned ZIP](https://github.com/ScienceRecheck/physics/releases/download/v0.1.1/ScienceRecheck-physics-v0.1.1.zip) or use Git.
+For the optional command-line tool, use Python 3.12 from the repository root. Download and unpack the [versioned ZIP](https://github.com/ScienceRecheck/The-Dauxois-collection/releases/download/v0.1.1/ScienceRecheck-physics-v0.1.1.zip) or use Git.
 
 ```bash
-git clone --branch v0.1.1 --depth 1 https://github.com/ScienceRecheck/physics.git
-cd physics
+git clone --branch v0.1.1 --depth 1 https://github.com/ScienceRecheck/The-Dauxois-collection.git
+cd The-Dauxois-collection
 python3 -B audit/sources.py GRL-01
 python3 -B audit/sources.py GRL-01 --download
 python3 -B audit/sources.py 034 --check
@@ -86,4 +86,4 @@ python3 -B audit/inputs.py --pdfs pdfs --external external
 
 An existing file with the wrong size or hash is left untouched. If an address fails or a version changes, record the date, URL, filename and observed digest. Use the [ENS index](https://perso.ens-lyon.fr/thierry.dauxois/PAPERS/), an arXiv version page, the journal or a library to locate an authorized copy. Check its SHA-256 before treating it as identical. A DOI may resolve to another edition. Compare changed versions separately and report any pagination changes.
 
-[Open a public issue](https://github.com/ScienceRecheck/physics/issues/new/choose) with the finding ID, version, page, method, result and uncertainty. Link to authorized copies. Keep PDFs, unpublished data and personal information out of public issues. [How to document a reproduction](CONTRIBUTING.md)
+[Open a public issue](https://github.com/ScienceRecheck/The-Dauxois-collection/issues/new/choose) with the finding ID, version, page, method, result and uncertainty. Link to authorized copies. Keep PDFs, unpublished data and personal information out of public issues. [How to document a reproduction](CONTRIBUTING.md)

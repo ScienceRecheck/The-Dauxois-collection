@@ -1,4 +1,4 @@
-# ScienceRecheck · Physics audit of the Dauxois collection
+# The Dauxois collection · Audit report
 
 **31 December 2026 · v0.1.1 · 151 PDFs · 2,153 pages**
 

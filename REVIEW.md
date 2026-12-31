@@ -1,6 +1,6 @@
 # Request for independent review
 
-**Physics · v0.1.1 · 31 December 2026**
+**The Dauxois collection · v0.1.1 · 31 December 2026**
 
 [Source guide](SOURCES.md) · [PDFs](PDFS.md) · [Findings](FINDINGS.md) · [Report](REPORT.md) · [Calculations](audit/METHODS.md) · [Response guide](CONTRIBUTING.md)
 

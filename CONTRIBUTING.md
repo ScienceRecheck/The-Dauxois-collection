@@ -34,6 +34,6 @@ The repository uses the [MIT License](LICENSE). Contributions are submitted unde
 
 ## Cite a result
 
-Give the release, finding ID and file or equation under discussion. For example, “ScienceRecheck Physics, v0.1.0, JPO-01, Table 1, run 44, preliminary review.” Cite the underlying publication separately. A [citation file](CITATION.cff) describes the software and report package.
+Give the release, finding ID and file or equation under discussion. For example, “ScienceRecheck, The Dauxois collection, v0.1.0, JPO-01, Table 1, run 44, preliminary review.” Cite the underlying publication separately. A [citation file](CITATION.cff) describes the software and report package.
 
 For a new release, update the version, status and documented counts together. Verify the source hashes where available. Run `python3 -B -m unittest discover -s tests -v` and `python3 -B verify.py --calculations` in the documented environment. Changes to reference data should explain which expectation changed and why.

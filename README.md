@@ -14,7 +14,7 @@ How much of a published result can a reader recover from the paper? We checked s
 
 Open the [ENS de Lyon index](https://perso.ens-lyon.fr/thierry.dauxois/PAPERS/) or follow a finding to the exact PDF page. On 31 December 2026 all 194 source downloads matched the recorded SHA-256 digests. To retrieve just the two examples below, run `python3 -B audit/sources.py examples --download` from the repository root. The [guide](SOURCES.md) also explains how to check files manually.
 
-[Download the searchable HTML reader](https://github.com/ScienceRecheck/physics/releases/download/v0.1.1/ScienceRecheck-physics-v0.1.1.html) · [Release files and checksums](https://github.com/ScienceRecheck/physics/releases/tag/v0.1.1)
+[Download the searchable HTML reader](https://github.com/ScienceRecheck/The-Dauxois-collection/releases/download/v0.1.1/ScienceRecheck-physics-v0.1.1.html) · [Release files and checksums](https://github.com/ScienceRecheck/The-Dauxois-collection/releases/tag/v0.1.1)
 
 ## Two results to check
 

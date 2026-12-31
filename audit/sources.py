@@ -130,7 +130,7 @@ def retrieve(source, root, download=False, open_url=None):
     if open_url is None:
         open_url = build_opener(SourceRedirect()).open
     request = Request(allowed(source.url), headers={
-        "User-Agent": "ScienceRecheck source retrieval (https://github.com/ScienceRecheck/physics)"
+        "User-Agent": "ScienceRecheck source retrieval (https://github.com/ScienceRecheck/The-Dauxois-collection)"
     })
     # Write only a hash-verified input. An existing file always wins a race.
     with open_url(request, timeout=45) as response:
